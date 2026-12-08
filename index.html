@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>The Pizza Place</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- navbar -->
+  <div class="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- banner -->
+  <div class="banner" id="home">
+    <h1>The Pizza Place 🍕</h1>
+    <p>Fresh Pizza | Hot Delivery | Kathmandu</p>
+    <button class="btn" onclick="openWhatsApp()">Message us on WhatsApp</button>
+  </div>
+
+  <!-- about -->
+  <div class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      The Pizza Place is a small pizza shop in Kathmandu. We bake every pizza
+      fresh in our oven with soft dough, tasty sauce and lots of cheese.
+      We make both veg and non-veg pizzas, so the whole family can enjoy.
+    </p>
+
+    <div class="info">
+      <h3>Fresh Dough</h3>
+      <p>Made by hand every morning</p>
+    </div>
+
+    <div class="info">
+      <h3>Veg and Non-Veg</h3>
+      <p>Something for everyone</p>
+    </div>
+
+    <div class="info">
+      <h3>Hot Delivery</h3>
+      <p>Order on WhatsApp</p>
+    </div>
+  </div>
+
+  <!-- menu -->
+  <div class="menu" id="menu">
+    <h2>Our Menu</h2>
+    <p>Prices are for a medium pizza. Extra cheese is Rs. 100.</p>
+
+    <!-- veg -->
+    <div class="list">
+      <h3>Veg Pizza</h3>
+      <ul>
+        <li>Margherita <span>Rs. 450</span></li>
+        <li>Mushroom Corn <span>Rs. 520</span></li>
+        <li>Farm Fresh <span>Rs. 550</span></li>
+        <li>Paneer Tikka <span>Rs. 600</span></li>
+      </ul>
+    </div>
+
+    <!-- nonveg -->
+    <div class="list">
+      <h3>Non-Veg Pizza</h3>
+      <ul>
+        <li>Chicken BBQ <span>Rs. 650</span></li>
+        <li>Chicken Sausage <span>Rs. 680</span></li>
+        <li>Chicken Tikka <span>Rs. 690</span></li>
+        <li>Pepperoni <span>Rs. 700</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- gallery -->
+  <div class="gallery" id="gallery">
+    <h2>Gallery</h2>
+    <img src="images/veg1.jpg" alt="Margherita Pizza">
+    <img src="images/veg2.jpg" alt="Farm Fresh Pizza">
+    <img src="images/veg3.jpg" alt="Paneer Tikka Pizza">
+    <img src="images/nonveg1.jpg" alt="Chicken BBQ Pizza">
+    <img src="images/nonveg2.jpg" alt="Chicken Sausage Pizza">
+    <img src="images/nonveg3.jpg" alt="Pepperoni Pizza">
+  </div>
+
+  <!-- contact -->
+  <div class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="details">
+      <p>Address: Kathmandu, Nepal</p>
+      <p>WhatsApp: +977 9800000000</p>
+      <p>Open: Every day, 10 AM to 9 PM</p>
+    </div>
+    <p id="status" class="msg"></p>
+
+    <!-- form -->
+    <div class="box">
+      <h3>Send us a message</h3>
+
+      <label>Your Name</label>
+      <input type="text" id="yourname" class="field" placeholder="Enter your name">
+
+      <label>Message</label>
+      <textarea id="message" class="field" rows="4" placeholder="Example: I want 2 Chicken BBQ pizzas"></textarea>
+
+      <button onclick="sendMessage()">Send on WhatsApp</button>
+      <p id="note" class="msg"></p>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <div class="footer">
+    <p>&copy; 2026 The Pizza Place, Kathmandu</p>
+  </div>
+
+  <!-- whatsapp -->
+  <button class="float" onclick="openWhatsApp()">WhatsApp</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

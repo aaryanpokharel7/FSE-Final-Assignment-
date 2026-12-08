@@ -1,0 +1,266 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff3e0;
+  color: #333;
+}
+
+/* heading */
+h2 {
+  font-size: 36px;
+  color: #b71c1c;
+  margin-bottom: 15px;
+}
+
+/* navbar */
+.navbar {
+  background-color: #b71c1c;
+  padding: 15px;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  margin: 0 15px;
+}
+
+/* hover */
+.navbar a:hover {
+  color: #ffcc00;
+}
+
+/* banner */
+.banner {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.banner h1 {
+  font-size: 56px;
+}
+
+.banner p {
+  font-size: 20px;
+  color: #ffcc00;
+  margin: 15px 0 30px 0;
+}
+
+/* button */
+.btn {
+  background-color: #25d366;
+  color: white;
+  font-size: 18px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1da851;
+}
+
+/* about */
+.about {
+  text-align: center;
+  padding: 60px 100px;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* info */
+.info {
+  display: inline-block;
+  vertical-align: top;
+  width: 250px;
+  margin: 30px 15px 0 15px;
+  padding: 20px;
+  background-color: white;
+  border-top: 4px solid #e65100;
+  border-radius: 10px;
+}
+
+.info h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.info p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* menu */
+.menu {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffe0b2;
+}
+
+.menu p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* list */
+.list {
+  display: inline-block;
+  vertical-align: top;
+  width: 400px;
+  margin: 30px 20px 0 20px;
+  padding: 25px;
+  background-color: white;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.list h3 {
+  font-size: 24px;
+  color: #e65100;
+  margin-bottom: 10px;
+}
+
+.list li {
+  list-style: none;
+  font-size: 18px;
+  padding: 12px 0;
+  border-bottom: 1px dashed #ccc;
+}
+
+/* price */
+.list span {
+  float: right;
+  font-weight: bold;
+  color: #b71c1c;
+}
+
+/* gallery */
+.gallery {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* photo */
+.gallery img {
+  display: inline-block;
+  width: 360px;
+  height: 240px;
+  object-fit: cover;
+  margin: 8px;
+  border-radius: 10px;
+  background-color: #eee;
+}
+
+/* contact */
+.contact {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffe0b2;
+}
+
+.details p {
+  font-size: 18px;
+  margin-top: 8px;
+}
+
+/* box */
+.box {
+  width: 450px;
+  margin: 30px auto 0 auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.box h3 {
+  text-align: center;
+  color: #e65100;
+  margin-bottom: 10px;
+}
+
+.box label {
+  display: block;
+  margin-top: 12px;
+  color: #555;
+}
+
+/* input */
+.field {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+/* send */
+.box button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #25d366;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.box button:hover {
+  background-color: #1da851;
+}
+
+/* message */
+.msg {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* footer */
+.footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* float */
+.float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  font-size: 16px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.float:hover {
+  background-color: #1da851;
+}
